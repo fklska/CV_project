@@ -64,22 +64,3 @@ input_seismic_data/
 ├── slides.md
 └── README.md
 ```
-
-## Результаты обучения
-
-| Куб | R train | R val | R test |
-| --- | ---: | ---: | ---: |
-| Inpainting | требуется запуск | требуется запуск | требуется запуск |
-| Outpainting | требуется запуск | требуется запуск | требуется запуск |
-
-Актуальная конфигурация ещё не обучалась. В репозитории нет входных данных и обученных весов. После выполнения ноутбуков итоговые значения R для train, val и test выводятся в блоке тестирования; их необходимо перенести в таблицу.
-
-После обучения сохраняются следующие артефакты:
-
-- `inpainting_unet_inference.pt` и `inpainting_cube_restored.npy`;
-- `outpainting_unet_inference.pt` и `outpainting_cube_restored.npy`;
-- `inpainting_training_history.png` и `outpainting_training_history.png`;
-- лучшие чекпоинты `best_inpainting_unet.pt` и `best_outpainting_unet.pt`;
-- журналы TensorBoard в `runs/`.
-
-Крупные данные, веса и журналы исключены из Git через `.gitignore`.
